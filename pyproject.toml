@@ -1,0 +1,41 @@
+[project]
+name = "dejaview"
+version = "0.1.0"
+description = "Déjà View: an AI script supervisor that checks takes against storyboard panels"
+authors = [
+    { name = "Revanth Thoutam", email = "thoutamrevanth27@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.1",
+    "numpy>=2.5.5",
+    "ollama>=0.6.5",
+    "open-clip-torch>=4.2.2",
+    "opentimelineio>=0.18.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "python-multipart>=0.0.34",
+    "scikit-learn>=1.9.1",
+    "smolagents[litellm]>=1.26.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "typer>=0.29.3",
+    "ultralytics>=8.4.226",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.8,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+dejaview = "dejaview.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

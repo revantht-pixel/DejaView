@@ -1,0 +1,80 @@
+[
+  {
+    "file": "panel_01.png",
+    "panel": 1,
+    "shot_size": "LS",
+    "subject": "center",
+    "focal_cell": [
+      1,
+      0
+    ],
+    "move": "static",
+    "duration_s": 4.0,
+    "text": "LS - static - 4s"
+  },
+  {
+    "file": "panel_02.png",
+    "panel": 2,
+    "shot_size": "MS",
+    "subject": "left_third",
+    "focal_cell": [
+      0,
+      0
+    ],
+    "move": "push_in",
+    "duration_s": 5.0,
+    "text": "MS - push in - 5s"
+  },
+  {
+    "file": "panel_03.png",
+    "panel": 3,
+    "shot_size": "CU",
+    "subject": "right_third",
+    "focal_cell": [
+      2,
+      1
+    ],
+    "move": null,
+    "duration_s": null,
+    "text": ""
+  },
+  {
+    "file": "panel_04.png",
+    "panel": 4,
+    "shot_size": "ELS",
+    "subject": "left_third",
+    "focal_cell": [
+      0,
+      1
+    ],
+    "move": "pan_right",
+    "duration_s": 6.0,
+    "text": "ELS  pan right  6s"
+  },
+  {
+    "file": "panel_05.png",
+    "panel": 5,
+    "shot_size": "MCU",
+    "subject": "center",
+    "focal_cell": [
+      1,
+      0
+    ],
+    "move": "pull_out",
+    "duration_s": 3.0,
+    "text": "pull out 3s"
+  },
+  {
+    "file": "panel_06.png",
+    "panel": 6,
+    "shot_size": "MLS",
+    "subject": "right_third",
+    "focal_cell": [
+      2,
+      0
+    ],
+    "move": "pan_left",
+    "duration_s": 8.0,
+    "text": "8s"
+  }
+]
