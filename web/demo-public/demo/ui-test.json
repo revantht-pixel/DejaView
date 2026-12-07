@@ -1,0 +1,1025 @@
+{
+ "slug": "ui-test",
+ "name": "ui-test",
+ "condition": "dejaview",
+ "tau": 0.8,
+ "panels": [
+  {
+   "panel": 1,
+   "shot_size": "LS",
+   "subject": "left_third",
+   "focal_cell": null,
+   "move": "static",
+   "duration_s": 3.0,
+   "notes": "wide, hold 3s",
+   "source": "edited",
+   "image_path": null,
+   "image_url": "/demo/files/ui-test/panels/panel_01.jpg"
+  },
+  {
+   "panel": 2,
+   "shot_size": "MS",
+   "subject": "right_third",
+   "focal_cell": null,
+   "move": "push_in",
+   "duration_s": 4.0,
+   "notes": "push in 4s",
+   "source": "edited",
+   "image_path": null,
+   "image_url": "/demo/files/ui-test/panels/panel_02.jpg"
+  },
+  {
+   "panel": 3,
+   "shot_size": "CU",
+   "subject": "center",
+   "focal_cell": [
+    1,
+    1
+   ],
+   "move": "static",
+   "duration_s": 2.5,
+   "notes": "CU, 2.5s, center",
+   "source": "edited",
+   "image_path": null,
+   "image_url": "/demo/files/ui-test/panels/panel_03.jpg"
+  }
+ ],
+ "takes": [
+  {
+   "take_id": "01_P1_centered",
+   "keyframe_url": "/demo/files/ui-test/keyframes/01_P1_centered.jpg",
+   "video_url": "/demo/files/ui-test/videos/01_P1_centered.mp4",
+   "duration_s": 3.0,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340289.7967548,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "01_P1_centered",
+    "path": "01_P1_centered.mp4",
+    "duration_s": 3.0,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.052629,
+    "shot_size": "LS",
+    "subject_x": 0.4915534496307373,
+    "subject_y": 0.25309988657633464,
+    "subject": "center",
+    "head_frac": 0.07977277967664931,
+    "person_frames": 1.0,
+    "focal_cell": [
+     1,
+     2
+    ],
+    "move": "static",
+    "move_stats": {
+     "tx": -1.266441557775712e-06,
+     "ty": -4.231028701766732e-06,
+     "scale": 1.0000074794027751,
+     "jitter": 0.0
+    },
+    "sharpness": 404.81962679034575,
+    "brightness": 125.47399739583334,
+    "uncertain": {},
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.051,
+     "decode": 0.052,
+     "subject": 1.99,
+     "motion": 0.068,
+     "saliency": 0.003,
+     "total": 2.166
+    }
+   },
+   "result": {
+    "take_id": "01_P1_centered",
+    "panel": 1,
+    "match": 0.8548,
+    "status": "fail",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "LS",
+      "measured": "LS",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "left_third",
+      "measured": "center (x=0.49)",
+      "score": 0.4193,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "static",
+      "measured": "static",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "duration_s",
+      "planned": "3.0",
+      "measured": "3.0",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 1 \u00b7 take 01_P1_centered \u00b7 match 0.85 \u00b7 FAIL @@",
+     "  shot_size: LS \u2713",
+     "- subject: left_third",
+     "+ subject: center (x=0.49)   (0.42)",
+     "  move: static \u2713",
+     "  duration_s: 3.0 \u2713"
+    ],
+    "fix": "Step / pan right so the subject sits on the left third.",
+    "fix_phrased": "Step / pan right so the subject sits on the left third.",
+    "assign_confidence": 0.4925,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Step / pan right so the subject sits on the left third."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Vary your shot sizes: get a wide, a medium and a close-up."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Step / pan right so the subject sits on the left third."
+    }
+   }
+  },
+  {
+   "take_id": "02_P1_good",
+   "keyframe_url": "/demo/files/ui-test/keyframes/02_P1_good.jpg",
+   "video_url": "/demo/files/ui-test/videos/02_P1_good.mp4",
+   "duration_s": 3.2,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340290.118282,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "02_P1_good",
+    "path": "02_P1_good.mp4",
+    "duration_s": 3.2,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.1270864,
+    "shot_size": "LS",
+    "subject_x": 0.32813923358917235,
+    "subject_y": 0.25159568786621095,
+    "subject": "left_third",
+    "head_frac": 0.07945128546820747,
+    "person_frames": 1.0,
+    "focal_cell": [
+     0,
+     2
+    ],
+    "move": "static",
+    "move_stats": {
+     "tx": -1.8674646992999787e-06,
+     "ty": 3.431797486887594e-06,
+     "scale": 1.0000127289222807,
+     "jitter": 0.0
+    },
+    "sharpness": 411.50448528819135,
+    "brightness": 123.98115017361111,
+    "uncertain": {},
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.045,
+     "decode": 0.053,
+     "subject": 0.154,
+     "motion": 0.064,
+     "saliency": 0.003,
+     "total": 0.321
+    }
+   },
+   "result": {
+    "take_id": "02_P1_good",
+    "panel": 1,
+    "match": 0.9998,
+    "status": "pass",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "LS",
+      "measured": "LS",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "left_third",
+      "measured": "left_third (x=0.33)",
+      "score": 0.9991,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "static",
+      "measured": "static",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "duration_s",
+      "planned": "3.0",
+      "measured": "3.2",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 1 \u00b7 take 02_P1_good \u00b7 match 1.00 \u00b7 PASS @@",
+     "  shot_size: LS \u2713",
+     "  subject: left_third \u2713",
+     "  move: static \u2713",
+     "  duration_s: 3.0 \u2713"
+    ],
+    "fix": "",
+    "fix_phrased": "",
+    "assign_confidence": 0.5161,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Matches the panel."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Hold each shot a couple of seconds longer than feels natural."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Matches the panel."
+    }
+   }
+  },
+  {
+   "take_id": "03_P2_no_push",
+   "keyframe_url": "/demo/files/ui-test/keyframes/03_P2_no_push.jpg",
+   "video_url": "/demo/files/ui-test/videos/03_P2_no_push.mp4",
+   "duration_s": 4.0,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340290.4896672,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "03_P2_no_push",
+    "path": "03_P2_no_push.mp4",
+    "duration_s": 4.0,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.2181191,
+    "shot_size": "MS",
+    "subject_x": 0.652962589263916,
+    "subject_y": 0.2272764417860243,
+    "subject": "right_third",
+    "head_frac": 0.14838205973307292,
+    "person_frames": 1.0,
+    "focal_cell": [
+     2,
+     1
+    ],
+    "move": "static",
+    "move_stats": {
+     "tx": 1.1152210385356508e-05,
+     "ty": -1.452715443787872e-06,
+     "scale": 0.9999566021517038,
+     "jitter": 0.0
+    },
+    "sharpness": 284.8269481644054,
+    "brightness": 123.60612847222222,
+    "uncertain": {
+     "focal_cell": "no single dominant focal point"
+    },
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.056,
+     "decode": 0.06,
+     "subject": 0.163,
+     "motion": 0.088,
+     "saliency": 0.003,
+     "total": 0.37
+    }
+   },
+   "result": {
+    "take_id": "03_P2_no_push",
+    "panel": 2,
+    "match": 0.7484,
+    "status": "fail",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "MS",
+      "measured": "MS",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "right_third",
+      "measured": "right_third (x=0.65)",
+      "score": 0.9935,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "push_in",
+      "measured": "static",
+      "score": 0.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": true
+     },
+     {
+      "field": "duration_s",
+      "planned": "4.0",
+      "measured": "4.0",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 2 \u00b7 take 03_P2_no_push \u00b7 match 0.75 \u00b7 FAIL @@",
+     "  shot_size: MS \u2713",
+     "  subject: right_third \u2713",
+     "- move: push_in   [critical]",
+     "+ move: static   (0.00)",
+     "  duration_s: 4.0 \u2713"
+    ],
+    "fix": "Add the push-in.",
+    "fix_phrased": "Add the push-in.",
+    "assign_confidence": 0.4006,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Add the push-in."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Vary your shot sizes: get a wide, a medium and a close-up."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Add the push-in."
+    }
+   }
+  },
+  {
+   "take_id": "04_P2_short_wide",
+   "keyframe_url": "/demo/files/ui-test/keyframes/04_P2_short_wide.jpg",
+   "video_url": "/demo/files/ui-test/videos/04_P2_short_wide.mp4",
+   "duration_s": 2.2,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340290.789749,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "04_P2_short_wide",
+    "path": "04_P2_short_wide.mp4",
+    "duration_s": 2.2,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.2908561,
+    "shot_size": "LS",
+    "subject_x": 0.6800686836242675,
+    "subject_y": 0.21708975897894967,
+    "subject": "right_third",
+    "head_frac": 0.0963182873196072,
+    "person_frames": 1.0,
+    "focal_cell": [
+     1,
+     2
+    ],
+    "move": "push_in",
+    "move_stats": {
+     "tx": 0.00012202213662115878,
+     "ty": 0.000653529114311277,
+     "scale": 1.245046579438938,
+     "jitter": 0.0
+    },
+    "sharpness": 260.06218858866754,
+    "brightness": 124.35876302083334,
+    "uncertain": {
+     "focal_cell": "no single dominant focal point"
+    },
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.047,
+     "decode": 0.059,
+     "subject": 0.144,
+     "motion": 0.046,
+     "saliency": 0.002,
+     "total": 0.299
+    }
+   },
+   "result": {
+    "take_id": "04_P2_short_wide",
+    "panel": 2,
+    "match": 0.7193,
+    "status": "fail",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "MS",
+      "measured": "LS",
+      "score": 0.3333,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "right_third",
+      "measured": "right_third (x=0.68)",
+      "score": 0.9938,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "push_in",
+      "measured": "push_in",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": true
+     },
+     {
+      "field": "duration_s",
+      "planned": "4.0",
+      "measured": "2.2",
+      "score": 0.55,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 2 \u00b7 take 04_P2_short_wide \u00b7 match 0.72 \u00b7 FAIL @@",
+     "- shot_size: MS",
+     "+ shot_size: LS   (0.33)",
+     "  subject: right_third \u2713",
+     "  move: push_in \u2713",
+     "- duration_s: 4.0",
+     "+ duration_s: 2.2   (0.55)"
+    ],
+    "fix": "Move closer (or push in) to frame from the waist up, and hold about 2 s longer.",
+    "fix_phrased": "Move closer (or push in) to frame from the waist up, and hold about 2 s longer.",
+    "assign_confidence": 0.257,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Move closer (or push in) to frame from the waist up, and hold about 2 s longer."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Try placing your subject on a rule-of-thirds line."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Move closer (or push in) to frame from the waist up, and hold about 2 s longer."
+    }
+   }
+  },
+  {
+   "take_id": "05_P2_good",
+   "keyframe_url": "/demo/files/ui-test/keyframes/05_P2_good.jpg",
+   "video_url": "/demo/files/ui-test/videos/05_P2_good.mp4",
+   "duration_s": 4.2,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340291.1761339,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "05_P2_good",
+    "path": "05_P2_good.mp4",
+    "duration_s": 4.2,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.4178975,
+    "shot_size": "MS",
+    "subject_x": 0.6716516971588135,
+    "subject_y": 0.19712598588731553,
+    "subject": "right_third",
+    "head_frac": 0.16928624047173393,
+    "person_frames": 1.0,
+    "focal_cell": [
+     2,
+     0
+    ],
+    "move": "push_in",
+    "move_stats": {
+     "tx": 0.00019529733194740615,
+     "ty": 0.00042748088739820005,
+     "scale": 1.246140632206795,
+     "jitter": 6.818263598549328e-06
+    },
+    "sharpness": 159.10589528625863,
+    "brightness": 122.38953125,
+    "uncertain": {
+     "focal_cell": "no single dominant focal point"
+    },
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.066,
+     "decode": 0.066,
+     "subject": 0.159,
+     "motion": 0.089,
+     "saliency": 0.003,
+     "total": 0.385
+    }
+   },
+   "result": {
+    "take_id": "05_P2_good",
+    "panel": 2,
+    "match": 0.9998,
+    "status": "pass",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "MS",
+      "measured": "MS",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "right_third",
+      "measured": "right_third (x=0.67)",
+      "score": 0.9991,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "push_in",
+      "measured": "push_in",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": true
+     },
+     {
+      "field": "duration_s",
+      "planned": "4.0",
+      "measured": "4.2",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 2 \u00b7 take 05_P2_good \u00b7 match 1.00 \u00b7 PASS @@",
+     "  shot_size: MS \u2713",
+     "  subject: right_third \u2713",
+     "  move: push_in \u2713",
+     "  duration_s: 4.0 \u2713"
+    ],
+    "fix": "",
+    "fix_phrased": "",
+    "assign_confidence": 0.6139,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Matches the panel."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Check the background for distractions before you roll."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Matches the panel."
+    }
+   }
+  },
+  {
+   "take_id": "06_P3_short",
+   "keyframe_url": "/demo/files/ui-test/keyframes/06_P3_short.jpg",
+   "video_url": "/demo/files/ui-test/videos/06_P3_short.mp4",
+   "duration_s": 1.2,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340291.467253,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "06_P3_short",
+    "path": "06_P3_short.mp4",
+    "duration_s": 1.2,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.4496548,
+    "shot_size": "CU",
+    "subject_x": 0.4680650234222412,
+    "subject_y": 0.36821327209472654,
+    "subject": "center",
+    "head_frac": 0.34269964430067273,
+    "person_frames": 1.0,
+    "focal_cell": [
+     1,
+     1
+    ],
+    "move": "static",
+    "move_stats": {
+     "tx": -1.3171761417572928e-06,
+     "ty": -7.957667748362631e-06,
+     "scale": 0.99999006302445,
+     "jitter": 0.0
+    },
+    "sharpness": 129.64499083719136,
+    "brightness": 98.9590625,
+    "uncertain": {},
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.074,
+     "decode": 0.063,
+     "subject": 0.131,
+     "motion": 0.021,
+     "saliency": 0.001,
+     "total": 0.29
+    }
+   },
+   "result": {
+    "take_id": "06_P3_short",
+    "panel": 3,
+    "match": 0.889,
+    "status": "fail",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "CU",
+      "measured": "CU",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "center",
+      "measured": "center (x=0.47)",
+      "score": 0.9652,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "focal_cell",
+      "planned": "(1,1)",
+      "measured": "(1,1)",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "static",
+      "measured": "static",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "duration_s",
+      "planned": "2.5",
+      "measured": "1.2",
+      "score": 0.48,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 3 \u00b7 take 06_P3_short \u00b7 match 0.89 \u00b7 FAIL @@",
+     "  shot_size: CU \u2713",
+     "  subject: center \u2713",
+     "  focal_cell: (1,1) \u2713",
+     "  move: static \u2713",
+     "- duration_s: 2.5",
+     "+ duration_s: 1.2   (0.48)"
+    ],
+    "fix": "Hold about 1 s longer.",
+    "fix_phrased": "Hold about 1 s longer.",
+    "assign_confidence": 0.5161,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Hold about 1 s longer."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Vary your shot sizes: get a wide, a medium and a close-up."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Hold about 1 s longer."
+    }
+   }
+  },
+  {
+   "take_id": "07_P3_good",
+   "keyframe_url": "/demo/files/ui-test/keyframes/07_P3_good.jpg",
+   "video_url": "/demo/files/ui-test/videos/07_P3_good.mp4",
+   "duration_s": 2.8,
+   "panel_override": null,
+   "kept": false,
+   "imported_at": 1796340291.725357,
+   "condition": "dejaview",
+   "measurement": {
+    "take_id": "07_P3_good",
+    "path": "07_P3_good.mp4",
+    "duration_s": 2.8,
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "created_at": 1796340161.512611,
+    "shot_size": "CU",
+    "subject_x": 0.46806509494781495,
+    "subject_y": 0.3682150734795464,
+    "subject": "center",
+    "head_frac": 0.3426953633626302,
+    "person_frames": 1.0,
+    "focal_cell": [
+     1,
+     1
+    ],
+    "move": "static",
+    "move_stats": {
+     "tx": -2.4756888016520534e-06,
+     "ty": -7.691988435229212e-06,
+     "scale": 0.9999837809061919,
+     "jitter": 1.59449938743147e-07
+    },
+    "sharpness": 129.64487798996913,
+    "brightness": 98.95901475694444,
+    "uncertain": {},
+    "keyframe_path": null,
+    "timings": {
+     "probe": 0.074,
+     "decode": 0.074,
+     "subject": 0.049,
+     "motion": 0.057,
+     "saliency": 0.003,
+     "total": 0.257
+    }
+   },
+   "result": {
+    "take_id": "07_P3_good",
+    "panel": 3,
+    "match": 0.993,
+    "status": "pass",
+    "fields": [
+     {
+      "field": "shot_size",
+      "planned": "CU",
+      "measured": "CU",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "subject",
+      "planned": "center",
+      "measured": "center (x=0.47)",
+      "score": 0.9652,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "focal_cell",
+      "planned": "(1,1)",
+      "measured": "(1,1)",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "move",
+      "planned": "static",
+      "measured": "static",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     },
+     {
+      "field": "duration_s",
+      "planned": "2.5",
+      "measured": "2.8",
+      "score": 1.0,
+      "weight": 1.0,
+      "uncertain": false,
+      "reason": "",
+      "critical": false
+     }
+    ],
+    "diff": [
+     "@@ panel 3 \u00b7 take 07_P3_good \u00b7 match 0.99 \u00b7 PASS @@",
+     "  shot_size: CU \u2713",
+     "  subject: center \u2713",
+     "  focal_cell: (1,1) \u2713",
+     "  move: static \u2713",
+     "  duration_s: 2.5 \u2713"
+    ],
+    "fix": "",
+    "fix_phrased": "",
+    "assign_confidence": 0.5848,
+    "assign_method": "auto",
+    "kept": false
+   },
+   "view": {
+    "condition": "dejaview",
+    "show_details": true,
+    "message": "Matches the panel."
+   },
+   "views": {
+    "none": {
+     "condition": "none",
+     "show_details": false,
+     "message": "Take saved."
+    },
+    "generic": {
+     "condition": "generic",
+     "show_details": false,
+     "message": "Hold each shot a couple of seconds longer than feels natural."
+    },
+    "dejaview": {
+     "condition": "dejaview",
+     "show_details": true,
+     "message": "Matches the panel."
+    }
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "panel": 1,
+   "n_takes": 2,
+   "best_take": "02_P1_good",
+   "best_status": "pass",
+   "best_match": 0.9998,
+   "covered": true
+  },
+  {
+   "panel": 2,
+   "n_takes": 3,
+   "best_take": "05_P2_good",
+   "best_status": "pass",
+   "best_match": 0.9998,
+   "covered": true
+  },
+  {
+   "panel": 3,
+   "n_takes": 2,
+   "best_take": "07_P3_good",
+   "best_status": "pass",
+   "best_match": 0.993,
+   "covered": true
+  }
+ ],
+ "exports": [
+  {
+   "name": "ui-test_20261203-163232.otio",
+   "url": "/demo/files/ui-test/exports/ui-test_20261203-163232.otio",
+   "path": "ui-test_20261203-163232.otio"
+  }
+ ]
+}

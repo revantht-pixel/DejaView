@@ -16,5 +16,7 @@ export default defineConfig({
       '/files': { target: api, changeOrigin: true },
     },
   },
-  build: { outDir: 'dist' },
+  // The static demo (VITE_DEMO=1) also ships the snapshot written by scripts/export_static_demo.py.
+  publicDir: process.env.VITE_DEMO === '1' ? 'demo-public' : 'public',
+  build: { outDir: process.env.VITE_DEMO === '1' ? 'dist-demo' : 'dist' },
 })

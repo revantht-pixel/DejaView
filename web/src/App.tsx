@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { api } from './api'
+import { api, DEMO } from './api'
 import type { Job, ProjectState, ProjectSummary } from './types'
 import { ProjectBar } from './components/ProjectBar'
 import { JobStrip } from './components/JobStrip'
@@ -55,7 +55,10 @@ export default function App() {
 
   const loadProjects = useCallback(async () => {
     try {
-      setProjects(await api.projects())
+      const list = await api.projects()
+      setProjects(list)
+      // The static demo has nothing to create: open its project straight away.
+      if (DEMO && list.length) setSlug((cur) => (cur && list.some((p) => p.slug === cur) ? cur : list[0].slug))
     } catch (e) {
       errToast(e)
       setProjects([])
@@ -174,6 +177,14 @@ export default function App() {
 
   return (
     <div className="app" data-tab={activeTab}>
+      {DEMO && (
+        <div className="admin-banner demo-banner" role="status">
+          <span>
+            Read-only demo: synthetic takes, already checked. Importing, re-scoring and the editing agent need the{' '}
+            <a href="https://github.com/revantht-pixel/DejaView">local app</a>.
+          </span>
+        </div>
+      )}
       {admin && (
         <div className="admin-banner" role="status">
           <span>Experimenter view: you see every detail, whatever the condition.</span>

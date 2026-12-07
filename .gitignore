@@ -6,6 +6,7 @@ data/*
 !data/panels_dev/
 web/node_modules/
 web/dist/
+web/dist-demo/
 .DS_Store
 *.otio
 eval/out/

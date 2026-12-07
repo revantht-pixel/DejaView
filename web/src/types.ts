@@ -110,6 +110,8 @@ export interface Take {
   measurement: TakeMeasurement
   result: TakeResult | null
   view: TakeView
+  /** Static demo only: the view under each pilot condition, so the switch works offline. */
+  views?: Partial<Record<Condition, TakeView>>
 }
 
 export interface CoverageRow {

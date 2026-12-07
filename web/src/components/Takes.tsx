@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import { api } from '../api'
+import { api, DEMO } from '../api'
 import type { Ctx } from '../App'
 import { FIELD_LABEL, pct } from '../labels'
 import type { Panel, Take } from '../types'
@@ -48,7 +48,7 @@ export function TakesSection({ ctx, filter, setFilter }: { ctx: Ctx; filter: str
         <span className="count">{state.takes.length}</span>
       </div>
 
-      <div className="import-bar">
+      {!DEMO && <div className="import-bar">
         <form className="import-folder" onSubmit={importFolder}>
           <label htmlFor="folder" className="field-label">Folder on the Mac</label>
           <div className="inline">
@@ -67,7 +67,7 @@ export function TakesSection({ ctx, filter, setFilter }: { ctx: Ctx; filter: str
             <input ref={fileRef} type="file" accept="video/*" multiple disabled={ctx.jobRunning} onChange={(e) => upload(e.target.files)} />
           </label>
         </div>
-      </div>
+      </div>}
 
       {state.takes.length > 0 && canFilter && (
         <div className="filter-row" role="group" aria-label="Filter takes by panel">

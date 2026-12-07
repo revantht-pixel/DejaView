@@ -124,6 +124,9 @@ input[type='checkbox'], input[type='radio'] { accent-color: var(--ink); width: 2
   background: repeating-linear-gradient(-45deg, var(--unsure) 0 14px, #e9a11c 14px 28px);
 }
 
+.demo-banner { background: var(--surface-2); color: var(--ink); font-weight: 500; border-bottom: 1px solid var(--line); }
+.demo-banner a { color: inherit; text-decoration: underline; }
+
 .projectbar {
   position: relative; z-index: 20;
   padding: 8px 14px; padding-top: max(8px, env(safe-area-inset-top));

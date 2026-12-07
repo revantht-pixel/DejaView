@@ -1,0 +1,9 @@
+/data/
+/eval/
+/tests/
+/src/
+/docs/
+/*.pdf
+/*.pptx
+/web/node_modules/
+/web/dist/

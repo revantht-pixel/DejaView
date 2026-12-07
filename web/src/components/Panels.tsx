@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { api } from '../api'
+import { api, DEMO } from '../api'
 import type { Ctx } from '../App'
 import { MOVE_LABEL, SHOT_HINT, SUBJECT_LABEL } from '../labels'
 import { MOVES, SHOT_SIZES, SUBJECTS, type Cell, type Panel, type PanelPatch, type ShotSpec } from '../types'
@@ -23,7 +23,7 @@ export function PanelsSection({ ctx }: { ctx: Ctx }) {
         <h2>Storyboard</h2>
         <span className="count">{panels.length}</span>
       </div>
-      <div className="add-panels">
+      {!DEMO && <div className="add-panels">
         <label className={`btn file-btn ${ctx.jobRunning ? 'disabled' : ''}`}>
           Add panel images
           <input ref={fileRef} type="file" accept="image/*" multiple disabled={ctx.jobRunning} onChange={(e) => upload(e.target.files)} />
@@ -33,7 +33,7 @@ export function PanelsSection({ ctx }: { ctx: Ctx }) {
           Read the shot from each sketch with AI
         </label>
         <button className="btn ghost" onClick={() => ctx.apply(api.addTypedPanel(state.slug))}>Add typed panel</button>
-      </div>
+      </div>}
       {panels.length === 0 ? (
         <div className="empty">
           <p>Upload your storyboard sketches in shot order, or type each shot in. Every field you leave blank is ignored when takes are checked.</p>

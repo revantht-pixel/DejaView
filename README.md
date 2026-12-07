@@ -34,6 +34,20 @@ uv run dejaview serve                     # http://<mac-ip>:8000, open it on a p
 with a `specs.json` of typed specs, or a `.json` file of specs. TAKES is a folder of videos.
 Flags: `--no-llm` (rules only, no VLM tie-break or LLM rewording), `--no-clip`, `--tau`.
 
+### Static demo (Vercel)
+
+The models can't run on Vercel, so the hosted version is a read-only snapshot of a checked
+project: browsing takes, diffs, the coverage board, the study switch (`?admin=1`) and the `.otio`
+download all work, while importing, editing panels and the editing agent are disabled.
+
+```bash
+uv run python scripts/export_static_demo.py ui-test   # snapshot -> web/demo-public/demo/
+cd web && VITE_DEMO=1 npm run build                    # -> web/dist-demo/
+```
+
+`vercel.json` runs that build; import the repo in Vercel and deploy with no other settings.
+Re-run the export and commit `web/demo-public/` to update what the demo shows.
+
 ## How it works
 
 | Step | Component | Model |
