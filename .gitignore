@@ -10,3 +10,5 @@ web/dist-demo/
 .DS_Store
 *.otio
 eval/out/
+.vercel
+.env*
